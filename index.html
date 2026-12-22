@@ -1,39 +1,71 @@
 ---
 title: Home
+home: true
 ---
 
-<section id="main-content">
-<p>
-  Building Dependable Systems Software Through Static Verification.
-</p>
+<section class="hero">
+  <img class="hero-art" src="img/metasepi_logo_back_v3.webp"
+       srcset="img/metasepi_logo_back_v3_1200.webp 1200w, img/metasepi_logo_back_v3.webp 1983w"
+       sizes="(max-width: 899px) 170vw, 100vw"
+       width="1983" height="793"
+       alt="The Metasepi mascot, a small cuttlefish, swimming over a coral reef">
+  <div class="container">
+    <div class="hero-text">
+      <h1>Building Dependable Systems Software Through Static Verification.</h1>
+      <p class="hero-lead">Metasepi is an open source project that builds Unix-like kernels and aims to turn most of their run-time errors into build-time errors.</p>
+      <p class="hero-actions">
+        <a class="button button-primary" href="https://github.com/takibi-lang/takibi">Takibi on GitHub</a>
+        <a class="button" href="about.html">About Metasepi</a>
+      </p>
+    </div>
+  </div>
+</section>
 
-<h2>Blog <a href="http://metasepi.org/rss_en.xml"><img src="img/feed-icon-20x20.png" /></a></h2>
-<ul>
+<div class="container home">
+<div class="home-main">
+<section>
+<h2>Now building: Takibi</h2>
+<p><a href="https://github.com/takibi-lang/takibi">Takibi</a> is a new systems language and a Linux-compatible kernel, developed together. When we fix a kernel bug, we look for a language rule or a build check that rejects the same kind of bug from then on.</p>
+<p>The kernel boots on QEMU and Raspberry Pi 5, and runs unmodified Alpine Linux programs such as BusyBox. It is a research prototype, not a production operating system.</p>
+<p><a href="https://github.com/takibi-lang/takibi#see-it-run-in-qemu">Try it in QEMU</a>, or see <a href="map.html">what we tried before Takibi</a>.</p>
+</section>
+
+<section>
+<h2>Blog <a class="feed" href="https://metasepi.org/rss_en.xml"><img src="img/feed-icon-20x20.png" alt="Blog feed" width="20" height="20"></a></h2>
+<ul class="post-list">
   $posts_en$
 </ul>
+<p><a href="en/posts.html">All blog posts</a></p>
+</section>
 
+<section>
+<h2>Sub Projects</h2>
+<ul class="projects">
+  <li><a href="https://github.com/takibi-lang">Takibi language</a>: the compiler, the kernel, and <a href="https://github.com/takibi-lang/takibi-hardware">a RISC-V SoC</a> that boots Linux on a low-cost FPGA board</li>
+  <li>Japanese translations of documents about <a href="http://jats-ug.metasepi.org/">ATS</a>, <a href="https://github.com/jverifast-ug/translate">VeriFast</a>, and <a href="http://fstar-ja.metasepi.org/">F*</a>, which are languages and tools for verified programming</li>
+  <li><a href="http://ajhc.metasepi.org/">Ajhc</a>: a Haskell compiler that we used to rewrite part of a NetBSD driver in Haskell (no longer developed)</li>
+</ul>
+</section>
+</div>
+
+<aside class="home-side">
+<section>
 <h2>Links</h2>
-<ul>
+<ul class="link-list">
   <li><a href="https://magazine.metasepi.org/">Quality Stack Magazine</a></li>
   <li><a href="https://github.com/metasepi">Source code</a></li>
   <li><a href="https://www.youtube.com/c/metasepi">Videos</a></li>
   <li><a href="http://groups.google.com/group/metasepi">Mailing list</a></li>
   <li><a href="http://metasepi.connpass.com/">Meetup in Japan</a></li>
 </ul>
-
-<h2>Sub Projects</h2>
-<ul>
-  <li><a href="https://github.com/takibi-lang">Takibi language</a> is an embedded language to capture errors on compile-time</li>
-  <li>Japanese translations about <a href="http://jats-ug.metasepi.org/">ATS</a>, <a href="https://github.com/jverifast-ug/translate">VeriFast</a>, and <a href="http://fstar-ja.metasepi.org/">F*</a></li>
-  <li><a href="http://ajhc.metasepi.org/">Ajhc</a> is a Haskell compiler for Arafura iteration (shutdowned)</li>
-</ul>
 </section>
 
-<aside id="sidebar">
+<section>
 <h2>Community</h2>
 <div><a href="https://x.com/metasepi?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @metasepi</a><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
 <iframe
   class="facebook-page-plugin"
+  title="Metasepi on Facebook"
   src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmetasepi&amp;tabs=&amp;width=200&amp;height=70&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=true&amp;show_facepile=false&amp;appId=310889061205"
   width="200"
   height="70"
@@ -44,11 +76,21 @@ title: Home
   allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
   loading="lazy">
 </iframe>
+</section>
 
+<section>
 <h2>Donate</h2>
 <div><iframe src="https://github.com/sponsors/metasepi/button" title="Sponsor metasepi" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
-<div><p><img src="img/donate_bitcoin_200x200.png" /><br><a href="bitcoin:15qcnttF66nu3veUQPsEGrveY8Eccy1jWc?label=DonateMetasepi"><font size="1"><i>15qcnttF66nu3veUQPsEGrveY8Eccy1jWc</i></font></a><br><a href="https://blockchain.info/address/15qcnttF66nu3veUQPsEGrveY8Eccy1jWc"><font size="1"><i>Who donated on Bitcoin?</i></font></a></p></div>
+<p class="bitcoin">
+  <img src="img/donate_bitcoin_200x200.png" alt="QR code of the Bitcoin donation address" width="140" height="140" loading="lazy">
+  <a href="bitcoin:15qcnttF66nu3veUQPsEGrveY8Eccy1jWc?label=DonateMetasepi">15qcnttF66nu3veUQPsEGrveY8Eccy1jWc</a>
+  <a href="https://blockchain.info/address/15qcnttF66nu3veUQPsEGrveY8Eccy1jWc">Who donated on Bitcoin?</a>
+</p>
+</section>
 
+<section>
 <h2>Deadline</h2>
-<script language="javascript" type="text/javascript" src="https://counting.hatelabo.jp/widget?count_id=91783" charset="utf-8"></script>
+<script src="https://counting.hatelabo.jp/widget?count_id=91783" charset="utf-8"></script>
+</section>
 </aside>
+</div>

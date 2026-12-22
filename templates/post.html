@@ -1,7 +1,14 @@
+<article class="post">
 <h1>$title$</h1>
-<div class="info">Posted on $date$ / Tags: $tags$</div>
+<div class="info">
+  <span class="post-date">$date$</span>
+  <span class="post-tags">$tags$</span>
+</div>
+<div class="post-body">
 $body$
-<p>
+</div>
+</article>
+<section class="comments" aria-label="Comments">
 <script src="https://giscus.app/client.js"
         data-repo="metasepi/metasepi-website"
         data-repo-id="MDEwOlJlcG9zaXRvcnkxMjgyMzQ5Nw=="
@@ -17,4 +24,4 @@ $body$
         crossorigin="anonymous"
         async>
 </script>
-</p>
+</section>

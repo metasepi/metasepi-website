@@ -1,7 +1,6 @@
 .slide-deck {
   aspect-ratio: 16 / 9;
   margin-bottom: 1em;
-  max-width: 610px;
   width: 100%;
 }
 
@@ -11,7 +10,7 @@
 }
 
 .slide-deck iframe {
-  border: 1px solid #ccc;
+  border: 1px solid #d5e0ec;
   box-sizing: border-box;
   display: block;
   height: 100%;

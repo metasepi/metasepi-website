@@ -4,12 +4,12 @@ td.lineNumbers { border-right: 1px solid #AAAAAA; text-align: right; color: #AAA
 td.sourceCode { padding-left: 5px; }
 code.sourceCode span.kw { color: #007020; font-weight: bold; } 
 code.sourceCode span.dt { color: #902000; }
-code.sourceCode span.dv { color: #40a070; }
-code.sourceCode span.bn { color: #40a070; }
-code.sourceCode span.fl { color: #40a070; }
-code.sourceCode span.ch { color: #4070a0; }
-code.sourceCode span.st { color: #4070a0; }
-code.sourceCode span.co { color: #60a0b0; font-style: italic; }
+code.sourceCode span.dv { color: #1f7a4d; }
+code.sourceCode span.bn { color: #1f7a4d; }
+code.sourceCode span.fl { color: #1f7a4d; }
+code.sourceCode span.ch { color: #2a5f95; }
+code.sourceCode span.st { color: #2a5f95; }
+code.sourceCode span.co { color: #5a6b7d; font-style: italic; }
 code.sourceCode span.ot { color: #007020; }
 code.sourceCode span.al { color: red; font-weight: bold; }
 code.sourceCode span.fu { color: #06287e; }
