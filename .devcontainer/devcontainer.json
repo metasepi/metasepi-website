@@ -1,0 +1,31 @@
+
+{
+  "name": "Metasepi Website - Haskell",
+  "image": "mcr.microsoft.com/devcontainers/base:trixie",
+  "remoteUser": "vscode",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "forwardPorts": [
+    8000
+  ],
+  "portsAttributes": {
+    "8000": {
+      "label": "Hakyll preview",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/claude/dot.claude,target=/home/vscode/.claude,type=bind",
+    "source=${localEnv:HOME}/claude/per-clone/${localWorkspaceFolderBasename}/dot.claude.json,target=/home/vscode/.claude.json,type=bind",
+    "source=metasepi-website-stack,target=/home/vscode/.stack,type=volume"
+  ],
+  "onCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends build-essential ca-certificates curl git pkg-config libffi-dev libgmp-dev libncurses-dev libtinfo-dev zlib1g-dev && curl -fsSL https://get.haskellstack.org/ | sudo sh && sudo rm -rf /var/lib/apt/lists/*",
+  "postCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude && sudo chown vscode:vscode /home/vscode/.stack && stack setup && stack build",
+  "containerEnv": {
+    "LANG": "en_US.UTF-8",
+    "LC_ALL": "en_US.UTF-8"
+  }
+}
