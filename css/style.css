@@ -156,7 +156,7 @@ th, td { padding: 0.45rem 0.7rem; border: 1px solid var(--line); text-align: lef
 .projects, .link-list { padding: 0; list-style: none; }
 .projects li { margin: 0; padding: 0.9rem 0; border-top: 1px solid var(--line); }
 .projects li:first-child { padding-top: 0; border-top: 0; }
-.facebook-page-plugin { display: block; margin-top: 0.75rem; }
+.facebook-page-plugin { display: block; margin-top: 0.75rem; border-radius: 8px; }
 .bitcoin { margin-top: 1rem; font-size: 0.8rem; }
 .bitcoin img, .bitcoin a { display: block; margin-bottom: 0.5rem; }
 
